@@ -11,3 +11,4 @@ Change v 4.64
 * Change: behavior on duplicate requests
 * New: compiled under Visual studio 2019 
 * Improved: increased size of dir window and better alignment  
+* Add: exponential delay for statistics reports
