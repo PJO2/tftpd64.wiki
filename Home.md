@@ -2,7 +2,7 @@ Welcome to the tftpd64 wiki!
 
 Change v 4.64
 * New icon (thanks to Marco)
-* Add option to convert '//' to '/'
+* Add option to convert '//' into '/'
 * Add DNS relay advertisement in Settings windows
 * fix : crash on empty DNS request
 * Suppress warning "DHCP mask empty" if DHCP is disabled
