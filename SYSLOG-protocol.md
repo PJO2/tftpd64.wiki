@@ -1,4 +1,3 @@
-# The Syslog Protocol
 
 The syslog protocol is a very basic protocol made for event logging.
 
