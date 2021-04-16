@@ -35,6 +35,7 @@ The key used is :
 \\HKEY_LOCAL_MACHINE\SOFTWARE\TFTPD32\DHCP
 Those values should be changed using the DHCP Server view.
 
+| parameter    | type            |
 | ------------ | --------------- |
 | IP_Pool      |    Type DWORD.  |
 | PoolSize     |    Type DWORD   |
