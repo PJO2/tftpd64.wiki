@@ -1,5 +1,6 @@
 TFTPD32 allows the user to modify the base (default) directory (used both for read and write requests), the security behavior and many communication parameters.
 
+![](https://github.com/PJO2/tftpd64/raw/master/images/Settings_Tftpd32%20Advanced%20Setup.JPG)
 The base directory can be changed at any time, however it does not affect the transfers in progress.
 
 ## TFTP options
