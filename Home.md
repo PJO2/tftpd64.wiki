@@ -1,14 +1,8 @@
 Welcome to the tftpd64 wiki!
 
-Change v 4.64
-* New icon (thanks to Marco)
-* Add option to convert '//' into '/'
-* Add DNS relay advertisement in Settings windows
-* fix : crash on empty DNS request
-* Suppress warning "DHCP mask empty" if DHCP is disabled
-* Improved: disk caching behavior
-* Fix: use of unsigned 32 bits int for file size reporting (impact only file >2Gb)
-* Change: behavior on duplicate requests
-* New: compiled under Visual studio 2019 
-* Improved: increased size of dir window and better alignment  
-* Add: exponential delay for statistics reports
+TFTPD64 has no installation program. To run TFTPD64 just launch the executable file tftpd64.exe.
+The following window appears:
+
+ ![Tftpd64](https://github.com/PJO2/tftpd64/raw/master/images/Documentation_tftpd32.jpg)
+
+TFTPD64 is already listening for incoming requests and the syslog server is running. Of course, no DHCP/BootP leases are provided as long as the DHCP configuration is not complete. 
