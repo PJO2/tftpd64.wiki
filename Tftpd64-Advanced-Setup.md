@@ -8,6 +8,7 @@ The key used is :
 
 It uses the following entries :
 
+| Parameter       | Description |
 | --------------- | -------------------------------- |
 | BaseDirectory   |  Type Char : The base directory |
 | Beep            |  Type BOOL |
